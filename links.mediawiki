@@ -1,5 +1,21 @@
 to read:
 http://highscalability.com/blog/2009/8/6/an-unorthodox-approach-to-database-design-the-coming-of-the.html
-
 http://highscalability.com/blog/2017/10/23/one-model-at-a-time-integrating-and-running-deep-learning-mo.html
+http://highscalability.com/blog/2016/10/12/lessons-learned-from-scaling-uber-to-2000-engineers-1000-ser.html
+http://highscalability.com/blog/2016/6/27/how-facebook-live-streams-to-800000-simultaneous-viewers.html
 
+http://highscalability.com/blog/2016/6/15/the-image-optimization-technology-that-serves-millions-of-re.html
+http://highscalability.com/blog/2016/4/20/how-twitter-handles-3000-images-per-second.html
+http://highscalability.com/plentyoffish-architecture
+http://highscalability.com/blog/2013/9/23/salesforce-architecture-how-they-handle-13-billion-transacti.html
+http://highscalability.com/blog/2013/11/4/espns-architecture-at-scale-operating-at-100000-duh-nuh-nuhs.html
+http://highscalability.com/blog/2011/12/19/how-twitter-stores-250-million-tweets-a-day-using-mysql.html
+http://www.youtube.com/watch?v=5cKTP36HVgI
+http://www.infoq.com/presentations/Twitter-Timeline-Scalability
+http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html
+http://highscalability.com/google-architecture
+http://www.youtube.com/watch?v=w5WVu624fY8
+http://highscalability.com/youtube-architecture
+http://highscalability.com/blog/2012/2/13/tumblr-architecture-15-billion-page-views-a-month-and-harder.html
+http://highscalability.com/blog/2009/8/5/stack-overflow-architecture.html
+http://highscalability.com/blog/2011/11/29/datasift-architecture-realtime-datamining-at-120000-tweets-p.html
