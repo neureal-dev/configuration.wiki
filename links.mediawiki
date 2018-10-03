@@ -19,3 +19,5 @@ http://highscalability.com/youtube-architecture
 http://highscalability.com/blog/2012/2/13/tumblr-architecture-15-billion-page-views-a-month-and-harder.html
 http://highscalability.com/blog/2009/8/5/stack-overflow-architecture.html
 http://highscalability.com/blog/2011/11/29/datasift-architecture-realtime-datamining-at-120000-tweets-p.html
+
+https://samnewman.io/index.html
