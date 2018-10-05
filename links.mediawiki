@@ -22,3 +22,6 @@ http://highscalability.com/blog/2011/11/29/datasift-architecture-realtime-datami
 
 https://samnewman.io/index.html
 https://blog.gotocon.com/
+
+
+https://www.youtube.com/watch?v=NP189MPfR7Q
