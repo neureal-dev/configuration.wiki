@@ -1,5 +1,5 @@
 to read:
-[ciscojabber://provision/?ServicesDomain=us.stt.net&VoiceServicesDomain=us.stt.net&ServiceDiscoveryExcludedServices=WEBEX&ServicesDomainSsoEmailPrompt=OFF jab]
+[ciscojabber://provision/?ServicesDomain=us.stt.net&VoiceServicesDomain=us.stt.net&ServiceDiscoveryExcludedServices=WEBEX&ServicesDomainSsoEmailPrompt=OFF]
 
 http://highscalability.com/blog/2009/8/6/an-unorthodox-approach-to-database-design-the-coming-of-the.html
 http://highscalability.com/blog/2017/10/23/one-model-at-a-time-integrating-and-running-deep-learning-mo.html
