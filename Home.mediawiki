@@ -3,6 +3,7 @@
 [[books]]
 [[video]]
 [[res]]
+[[must watch]]
 
 *[[back exercises]]
 *[[chest exercises]]
