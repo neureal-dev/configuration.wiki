@@ -36,4 +36,13 @@ https://isocpp.org/blog/2012/12/systematic-error-handling-in-c-andrei-alexandres
 https://www.youtube.com/watch?v=m25p3EtBua4
 http://ptgmedia.pearsoncmg.com/images/020163371x/supplements/Exception_Handling_Article.html
 
+https://www.joelonsoftware.com/2005/05/11/making-wrong-code-look-wrong/
+https://en.wikipedia.org/wiki/Invariant_(mathematics)#Invariants_in_computer_science
+https://en.cppreference.com/w/cpp/language/function-try-block
+https://en.cppreference.com/w/cpp/thread/async
+https://en.cppreference.com/w/cpp/utility/program/longjmp
+ggl:scott meyers c++
+ggl:iron law of legacy refactoring
+http://www.stroustrup.com/
+
 
