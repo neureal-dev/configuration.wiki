@@ -33,5 +33,6 @@ https://www.youtube.com/watch?v=NP189MPfR7Q
 http://www.open-std.org/jtc1/sc22/wg21/docs/TR18015.pdf
 
 https://isocpp.org/blog/2012/12/systematic-error-handling-in-c-andrei-alexandrescu
+https://www.youtube.com/watch?v=m25p3EtBua4
 
 
