@@ -44,5 +44,5 @@ https://en.cppreference.com/w/cpp/utility/program/longjmp
 ggl:scott meyers c++
 ggl:iron law of legacy refactoring
 http://www.stroustrup.com/
-
+http://www.modernescpp.com/index.php/c-core-guidelines-rules-to-error-handling
 
