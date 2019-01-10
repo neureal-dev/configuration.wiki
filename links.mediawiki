@@ -45,4 +45,14 @@ ggl:scott meyers c++
 ggl:iron law of legacy refactoring
 http://www.stroustrup.com/
 http://www.modernescpp.com/index.php/c-core-guidelines-rules-to-error-handling
-
+https://www.acodersjourney.com/top-15-c-exception-handling-mistakes-avoid/
+https://isocpp.org/wiki/faq/exceptions#exceptions-avoid-spreading-out-error-logic
+https://www.jarchitect.com/QACenter/index.php?qa=64&qa_1=do-not-use-c-exceptions
+https://www.jarchitect.com/QACenter/index.php?qa=64&qa_1=do-not-use-c-exceptions
+https://www.quora.com/Why-should-I-use-try-catch-aka-exception-handling-if-I-can-use-simple-if-else-with-proper-condition-in-order-to-avoid-an-exceptional-situation
+https://foonathan.net/blog/2017/01/09/exceptions-constructor.html
+https://stackoverflow.com/questions/3490106/we-do-not-use-c-exceptions-whats-the-alternative-let-it-crash
+https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Stroustrup94
+https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Re-finally
+https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Re-design
+https://akrzemi1.wordpress.com/2014/12/02/a-gotcha-with-optional/
