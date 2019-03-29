@@ -10,4 +10,4 @@
 *[[all body exercises]]
 *[[abs exercises]]
 
-*[[supper putty]]https://downloads.solarwinds.com/solarwinds/Release/FreeTool/SolarWinds-FT-Solar-PuTTY-2.0.zip
+*[[https://downloads.solarwinds.com/solarwinds/Release/FreeTool/SolarWinds-FT-Solar-PuTTY-2.0.zip]]
