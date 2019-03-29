@@ -1,3 +1,10 @@
+https://github.com/Java-aid/Hackerrank-Solutions
+https://thispointer.com/c11-multithreading-part-8-stdfuture-stdpromise-and-returning-values-from-thread/
+https://www.acodersjourney.com/top-20-cplusplus-multithreading-mistakes/
+https://gitlab.com/cantordust/threadpool/blob/master/include/threadpool.hpp
+https://lemire.me/blog/2012/06/20/do-not-waste-time-with-stl-vectors/
+https://github.com/reactivex
+
 https://instagram-engineering.com/
 
 https://aws.amazon.com/architecture/?sc_channel=em&sc_campaign=global_LN_ENT_cloudnativeapplications_2017&sc_medium=em_60188&sc_content=ln_ln_ot&sc_country=US&sc_geo=GLBL&sc_category=mult&sc_outcome=ln&trk=em_60188&mkt_tok=eyJpIjoiWkRSbU5UaGxOR1ZpTVRObSIsInQiOiJNTmF3d29nZERxOElrek5QSHpXdndzNjJ0bW5Eb0dKcTFlbWo1QlBCa3B2SjRnbmgzQWlSKzFJM0NHcWFcL1wvb3V3VVJRb1kzMHlOZUV5MGRhUWdBQXUwNnduMEFkY1dZRjRoU3ZkWFlsXC83ZmZXc094NzltZ1RhRldDVkRObjZueSJ9
