@@ -56,3 +56,12 @@ https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Stroustrup94
 https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Re-finally
 https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Re-design
 https://akrzemi1.wordpress.com/2014/12/02/a-gotcha-with-optional/
+
+https://blog.coinbase.com/on-becoming-a-senior-technical-leader-14106f1383b8
+https://www.edx.org/course/programming-reactive-systems-2
+https://www.flowtraders.com/careers/events/speed-interviews-360-trading
+https://respectedresumes.com/
+https://executive-education.mit.edu/mit-machine-learning-online-short-course-sf/?utm_source=linkedin_nf&utm_campaign=l1727b_nf_mit-ml_pst_us-t1_a_a_x_c_comp_-_-_cpc&utm_content=copy1_imageb1_st_&utm_medium=paid_social
+https://www.inc.com/jeff-haden/heres-how-google-knows-in-less-than-5-minutes-if-someone-is-a-great-leader.html
+https://www.inc.com/jeff-haden/want-to-be-a-great-leader-become-a-great-identifier.html
+https://www.inc.com/jeff-haden/want-to-be-a-great-leader-do-this-one-thing-first-most-bosses-do-the-opposite.html
