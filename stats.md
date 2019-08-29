@@ -77,3 +77,42 @@ mean response time: 0.39259s
 mean response time: 0.39186s
        88.96 real        11.94 user        18.18 sys
 
+$ sh run.sh
+1
+mean response time: 0.13269s
+       30.82 real         2.57 user         0.50 sys
+2
+mean response time: 0.11544s
+mean response time: 0.11028s
+       26.95 real         3.13 user         2.43 sys
+4
+mean response time: 0.09930s
+mean response time: 0.10067s
+mean response time: 0.10009s
+mean response time: 0.09934s
+       27.46 real         4.08 user         5.70 sys
+8
+mean response time: 0.14801s
+mean response time: 0.14849s
+mean response time: 0.14692s
+ mean response time: 0.14563s
+mean response time: 0.14654s
+mean response time: 0.14516s
+mean response time: 0.14405s
+mean response time: 0.14787s
+       42.42 real         7.40 user        12.18 sys
+12
+mean response time: 0.19301s
+mean response time: 0.19527s
+mean response time: 0.19248s
+mean response time: 0.19103s
+mean response time: 0.19046s
+mean response time: 0.19508s
+mean response time: 0.19309s
+mean response time: 0.19289s
+mean response time: 0.19486s
+mean response time: 0.19501s
+mean response time: 0.19610s
+mean response time: 0.19477s
+       60.13 real        11.24 user        18.15 sys
+
