@@ -116,3 +116,45 @@ mean response time: 0.19610s
 mean response time: 0.19477s
        60.13 real        11.24 user        18.15 sys
 
+
+asio upd:
+1
+mean response time: 0.14293s
+       33.89 real         2.71 user         0.55 sys
+2
+mean response time: 0.15977s
+mean response time: 0.15915s
+       31.72 real         3.50 user         2.87 sys
+4
+mean response time: 0.12591s
+mean response time: 0.12908s
+mean response time: 0.12939s
+mean response time: 0.13209s
+       30.05 real         4.07 user         6.21 sys
+8
+mean response time: 0.20344s
+mean response time: 0.20508s
+mean response time: 0.21095s
+mean response time: 0.21425s
+mean response time: 0.20756s
+mean response time: 0.20794s
+mean response time: 0.21074s
+mean response time: 0.20921s
+       53.24 real         8.17 user        12.20 sys
+12
+mean response time: 0.30874s
+mean response time: 0.29959s
+mean response time: 0.31519s
+mean response time: 0.29985smean response time: 0.30485s
+
+mean response time: 0.30553s
+mean response time: 0.31362s
+mean response time: 0.30829s
+mean response time: 0.30602s
+mean response time: 0.30899s
+mean response time: 0.30544s
+mean response time: 0.30666s
+       77.39 real        11.49 user        18.21 sys
+
+asio buffer:
+
