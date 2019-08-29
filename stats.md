@@ -36,3 +36,44 @@ mean response time: 5.39164s
 mean response time: 5.39712s
 mean response time: 5.39899s
       596.95 real        12.29 user        18.25 sys
+
+ASIO RELEASE:
+$ sh run.sh
+1
+mean response time: 0.13171s
+       31.85 real         2.68 user         0.63 sys
+2
+mean response time: 0.15141s
+mean response time: 0.15729s
+       32.58 real         3.33 user         2.62 sys
+4
+mean response time: 0.14504s
+mean response time: 0.14447s
+mean response time: 0.14583s
+mean response time: 0.14851s
+       33.50 real         4.27 user         6.36 sys
+8
+mean response time: 0.25224s
+mean response time: 0.24829s
+mean response time: 0.26001s
+mean response time: 0.25904s
+mean response time: 0.25877s
+mean response time: 0.25993s
+mean response time: 0.25972s
+mean response time: 0.26525s
+       59.95 real         8.01 user        13.14 sys
+12
+mean response time: 0.38736s
+mean response time: 0.38802s
+mean response time: 0.38214s
+mean response time: 0.39719s
+mean response time: 0.38258s
+mean response time: 0.39126s
+mean response time: 0.38819s
+mean response time: 0.38944s
+mean response time: 0.38787s
+mean response time: 0.40088s
+mean response time: 0.39259s
+mean response time: 0.39186s
+       88.96 real        11.94 user        18.18 sys
+
